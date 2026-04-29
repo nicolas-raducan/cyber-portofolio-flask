@@ -1,0 +1,9 @@
+#Python and Flask virtual env
+flaskVenv/
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+#OS generated files
+.DS_Store
